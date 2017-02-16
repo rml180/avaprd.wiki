@@ -1,5 +1,7 @@
-Facebook
+* Facebook
 
-Google
+* Google
 
-Apple ID ?
+* Twitter
+
+Momentan keine anderen Methoden geplant.
